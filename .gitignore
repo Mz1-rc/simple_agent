@@ -1,0 +1,14 @@
+# build output
+*.exe
+*.o
+*.obj
+*.res
+*.pdb
+*.ilk
+build/
+
+# local configuration (contains the API key)
+.env
+
+# screenshots / scratch
+shot*.png
